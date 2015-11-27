@@ -19,6 +19,7 @@
 #  $ python scripts/manage_translations.py fetch --language=es --resources=locale
 
 
+import utils.session
 import os
 from argparse import ArgumentParser
 from argparse import RawTextHelpFormatter
